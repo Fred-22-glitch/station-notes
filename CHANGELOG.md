@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.5
+- Inherited notebook theme: linen paper background, redrawn corner flourishes and quill in an inkwell, a smaller bottom branch (no longer in the way while typing) and dark brown canvas arrows.
+- Backup badge in each theme's color; on Cyberpunk it shows again, below the yellow strip.
+- Tasks: the checkbox sits on the first line of the text and only the box itself reacts to taps (tapping above, below or beside it no longer checks it).
+- Images on phones: handles the same size as on desktop. On desktop, press Delete to remove an image.
+- Text size wheel: vibrates on each number.
+- Read aloud on Android: each sentence asks the voice engine for its own language (everything could come out in a single language's voice).
+
 ## 0.7.4
 - Tasks: double-tap (or double-click) the checkbox to turn the ✓ into a red X, for a task you won't do; one tap on the X brings back the empty box. Images and drawings no longer go into a task line, headings leave the list, and Backspace on a heading right below a list no longer merges it into the list.
 - Images and drawings: corners resize keeping the proportions, and the handles in the middle of each side stretch only the width or only the height. Press and hold an image and drag it to ⋯ to drop it in the trash (removed from the note only). Double-tap a drawing to edit it. The "Image" bar is gone.
