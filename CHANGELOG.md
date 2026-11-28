@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.4
+- Tasks: double-tap (or double-click) the checkbox to turn the ✓ into a red X, for a task you won't do; one tap on the X brings back the empty box. Images and drawings no longer go into a task line, headings leave the list, and Backspace on a heading right below a list no longer merges it into the list.
+- Images and drawings: corners resize keeping the proportions, and the handles in the middle of each side stretch only the width or only the height. Press and hold an image and drag it to ⋯ to drop it in the trash (removed from the note only). Double-tap a drawing to edit it. The "Image" bar is gone.
+- Phones: tapping or holding an image no longer opens the keyboard; the note page no longer slides sideways.
+- Reorganized bottom bar on phones: text size wheel (drag up or down, or tap to pick), A⬆, undo, redo, lists, tasks, quote, divider, table, image, drawing, dictation and code. The A⬆ panel is leaner, and the selection menu no longer shows on top of it nor has "Flashcard".
+- Read aloud on Android: each sentence is read in its own language's voice again (the whole note was coming out in the last language's voice).
+- Inherited notebook theme: parchment page with a frame, corner flourishes and a quill in an inkwell; on the canvas, arrows show in ivory over the wood.
+- Backup badge in the top-left corner; "Support" button with a label; correct line spacing when exporting to Word.
+
 ## 0.7.3
 - Sync: images inside notes no longer disappear. A note arriving from another device lost its images when opened and went back that way to the others. Fewer "(conflict)" copies too: canvas notes and the empty lines the editor adds on its own no longer count as edits.
 - Images and hand drawings in notes: handles on all 4 corners to resize, showing the percentage while you drag. On phones, tapping an image selects it (without opening the keyboard) and the handles are larger, inside the corners.
@@ -10,7 +19,7 @@
 - Device sync: rename this device (the name reaches the others) and give the others a nickname; a more compact screen.
 - Backup badge: just the green shield; details show on hover.
 - Support: Ko-fi only.
-- Lighter: old code cleaned up; the app no longer redraws the whole screen every minute, and the APK is about 25 MB smaller.
+- Lighter: old code cleaned up; the app no longer redraws the whole screen every minute, and the APK is 6 MB smaller.
 
 ## 0.7.1
 - Device sync: far fewer "(conflict)" copies. A conflict now only happens when the note's content really changed on both devices since the last exchange; opening a note, moving it to another folder, favoriting it or turning on read mode no longer count as edits.
