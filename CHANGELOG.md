@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.7.6
+- Canvas redesign: one bottom toolbar with select, pen, highlighter, eraser, shapes, note, image, undo and ⋯ (lasso, search, present, AI). While drawing, only a small color and width bar shows; while typing in a block, only the text toolbar. Desktop shortcuts: V, P, H, E.
+- Free-floating photos on the canvas: drag a photo in, paste with Ctrl+V, or use the Image button (gallery on Android). Strokes drawn over a photo move with it.
+- Pen: the stylus draws right away, no tool switch needed, and fingers pan the canvas; a quick stylus tap acts as a click. While the stylus is down, a resting palm no longer moves the canvas. Fixed a bug that kept the stylus from drawing.
+- Tasks: each tap on the checkbox moves one step (empty → ✓ → X → empty) and no longer opens the phone keyboard. New: a per-list "Sorted" option (done tasks move to the end) and arrows to move a task up or down.
+- Read aloud uses the device language.
+- Spell check: a misspelled word stays underlined when you click it, until it is fixed, ignored or added to the dictionary.
+- Sync without "(conflict)" copies: the last saved version wins and the other one goes to the note's history.
+- Desktop: only one app window at a time; no rubber-band effect on two-finger scrolling; the caret follows the chosen font size.
+- Long folder names show on up to three lines.
+- Soft cyberpunk: the "+ New" button works again. Soft cyberpunk and Melted ice cream use far less CPU: effects run in short bursts and pause while you type.
+- "Sorted", arrows, canvas toolbar and photos styled for each theme.
+
 ## 0.7.5
 - Inherited notebook theme: linen paper background, redrawn corner flourishes and quill in an inkwell, a smaller bottom branch (no longer in the way while typing) and dark brown canvas arrows.
 - Backup badge in each theme's color; on Cyberpunk it shows again, below the yellow strip.
