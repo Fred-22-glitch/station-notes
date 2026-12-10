@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.7
+- Notes without a storage cap: the "internal storage full" warning showed up even with plenty of free space. Notes and their images now live in storage that uses the device's space; existing notes move there on their own the first time the app opens.
+- Canvas: the toolbar sits at the top, on desktop and on phones.
+- Smoother sidebar scrolling on phones.
+- Moving a folder into another one takes everything along (subfolders and notes), vault included.
+- The blinking cursor follows the text size in every font (in some fonts it was much taller).
+- Buttons and the app name are no longer selectable as text; holding a button on a phone shows its name, always on screen.
+
 ## 0.7.6
 - Canvas redesign: one bottom toolbar with select, pen, highlighter, eraser, shapes, note, image, undo and ⋯ (lasso, search, present, AI). While drawing, only a small color and width bar shows; while typing in a block, only the text toolbar. Desktop shortcuts: V, P, H, E.
 - Free-floating photos on the canvas: drag a photo in, paste with Ctrl+V, or use the Image button (gallery on Android). Strokes drawn over a photo move with it.
