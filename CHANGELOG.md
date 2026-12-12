@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.0
+- Legibility pass across all themes: the mind map root is readable again in Cyberpunk, Titanium and Legacy Notebook; quiz right/wrong feedback now shows in dark themes.
+- Flashcards: stronger labels, delete button and shortcuts; dark cards in the dark Notebook theme.
+- Text fields get a visible border and theme-colored placeholder; canvas frame outlines are clearer.
+- Per-theme fixes: Café sidebar, Sorvete and Café active buttons, Cyberpunk selected note, Legacy Notebook frame titles.
+
 ## 0.7.9
 - Sidebar: scrolls right away again, with the mouse or a finger over folders and notes (it only moved from the edge or after waiting a few seconds).
 
