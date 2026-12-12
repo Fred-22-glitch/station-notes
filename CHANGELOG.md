@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.7.9
+- Sidebar: scrolls right away again, with the mouse or a finger over folders and notes (it only moved from the edge or after waiting a few seconds).
+
 ## 0.7.8
 - AI mind map as a left-to-right tree: theme on the left, concepts, and short explanatory phrases next to each one. Branches as thin lines, no boxes; on phones the map opens readable.
 - Phones: bigger toolbar buttons (easier to tap), bottom bar kept away from the back gesture and faded at the edge when more buttons are off-screen; Undo on the canvas bar.
