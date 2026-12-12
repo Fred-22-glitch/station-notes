@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.7.8
+- AI mind map as a left-to-right tree: theme on the left, concepts, and short explanatory phrases next to each one. Branches as thin lines, no boxes; on phones the map opens readable.
+- Phones: bigger toolbar buttons (easier to tap), bottom bar kept away from the back gesture and faded at the edge when more buttons are off-screen; Undo on the canvas bar.
+- More comfortable reading: the Inherited notebook theme uses a serif body font (handwriting stays in headings), softer text in dark themes, warm white pages, and 18 px text by default on phones.
+- First launch: the app and tour come first; the vault folder is asked for later.
+- Clearer Pro screen, with the price on the buy button.
+- Polish: empty screens with an explanation and a button, bottom-sheet dialogs on phones, visible keyboard focus on desktop, error messages that say what to do, canvas arrows in the theme color.
+
 ## 0.7.7
 - Notes without a storage cap: the "internal storage full" warning showed up even with plenty of free space. Notes and their images now live in storage that uses the device's space; existing notes move there on their own the first time the app opens.
 - Canvas: the toolbar sits at the top, on desktop and on phones.
