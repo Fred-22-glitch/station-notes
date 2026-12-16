@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.8.2
+- Rename inline in the sidebar: double-click a note name (desktop) or press F2 on the open note; Enter saves, Esc cancels.
+- "Undo" in the notice after moving a note, a selection or a folder to the trash.
+- Optional auto list when typing "- " or "1. " at the start of a line (Settings > Note text; off by default).
+- Import .html pages (e.g. Notion export): title, bold, lists and headings become a text note; nothing in the file is executed and web links are kept as "text (URL)".
+
 ## 0.8.1
 - Per-theme sticky note colors: Titanium, Cyberpunk, Legacy Notebook, Ice Cream and Polaroid get their own palettes that stay visible on the background; color swatches are visible on light and dark toolbars.
 - Fixed the block color bar not accepting clicks in Cyberpunk and Legacy Notebook.
