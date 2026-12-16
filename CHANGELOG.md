@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.1
+- Per-theme sticky note colors: Titanium, Cyberpunk, Legacy Notebook, Ice Cream and Polaroid get their own palettes that stay visible on the background; color swatches are visible on light and dark toolbars.
+- Fixed the block color bar not accepting clicks in Cyberpunk and Legacy Notebook.
+- Delete safety: removing a flashcard or an AI result asks for confirmation; deleting a canvas block shows "Block deleted · Undo".
+- Sidebar search ignores accents.
+- Clearer wording in Vault and Sync ("connected devices", "Disconnect"); Pro key screen mentions checking spam.
+- Desktop keyboard: Ctrl+N creates the note in the open folder and does nothing while a dialog is open; Ctrl+K outside the text opens the command palette; Tab moves between buttons again; shortcut list in "How it works".
+- Mobile: larger touch targets for the reminder X and block toolbar buttons.
+
 ## 0.8.0
 - Legibility pass across all themes: the mind map root is readable again in Cyberpunk, Titanium and Legacy Notebook; quiz right/wrong feedback now shows in dark themes.
 - Flashcards: stronger labels, delete button and shortcuts; dark cards in the dark Notebook theme.
