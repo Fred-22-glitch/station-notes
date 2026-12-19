@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.8.3
+- Export, backup and canvas image show a progress notice as soon as they start.
+- Sync shows how many notes are left and reports whether it synced or no device responded.
+- Desktop: menus and dialogs open from the clicked button; on mobile they still slide up from the bottom.
+- Short pulse on confirmation (file saved, prompt copied, right answer) and smooth icon changes.
+- Quick test results screen with a score chart.
+- Fixed: the sync code field accepted letters.
+- Animations honor the system "reduce motion" setting.
+
 ## 0.8.2
 - Rename inline in the sidebar: double-click a note name (desktop) or press F2 on the open note; Enter saves, Esc cancels.
 - "Undo" in the notice after moving a note, a selection or a folder to the trash.
