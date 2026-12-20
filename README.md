@@ -50,7 +50,7 @@ No account, no ads, no telemetry. Distributed by [OmniStation](https://omnistati
 - Laid out as a document page (A4 width, margins); full width on phones
 - 24 fonts, exact font size (8–96), line spacing, colors, highlighter, headings, lists, checklists, tables, images, quotes and code blocks
 - Built-in spell checker on every platform (Hunspell, on-device): misspelled words get a red wavy underline. On desktop, right-click for suggestions; on Android the keyboard already corrects, so a long press just offers Ignore or Add to dictionary
-- Dictation with the app's own panel (live text and a Stop button)
+- Dictation that runs on the device (Whisper), with no Google speech service: pauses don't stop it
 - Continuous scroll or book mode (side-turning pages)
 - Links between notes (`[[` or Ctrl+K) and full-text search; renaming the note's top heading renames the note
 - Selection menu (bold, italic, underline, strikethrough, color, highlight, link) and a `/` menu for blocks
