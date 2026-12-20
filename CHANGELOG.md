@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.8.4
+- AI: notes with headings are read section by section. The mind map uses the note's headings as branches, with items that explain them; summary, flashcards and quick test cover the whole note, and questions not backed by the text are dropped.
+- Mind map: opens to both sides on desktop, one color per concept from each theme's palette, theme font, and blocks that no longer overlap.
+- Separate layers (background, bars, dialogs): menus and dialogs have their own surface and shadow, one menu open at a time, Esc closes.
+- Motion: buttons, lists and cards respond to mouse and touch; menus and dialogs enter and leave with a short animation.
+- Right, wrong, warning and highlight colors are set per theme; fixed washed-out text in light themes when the system is in dark mode.
+- Flashcards: answer buttons follow the theme; Café, Watercolor and Polaroid get their own card.
+- Split view: the note title fits in the bar and both sides share the same background.
+- Larger headings in Legacy Notebook, full calendar on short screens, and a single highlighted button per dialog.
+
 ## 0.8.3
 - Export, backup and canvas image show a progress notice as soon as they start.
 - Sync shows how many notes are left and reports whether it synced or no device responded.
