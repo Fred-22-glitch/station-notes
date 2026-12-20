@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.8.5
+- Android dictation is transcribed on the device, offline and without Google's speech service. Pauses don't stop it, and text lands in the note while you talk. The first use downloads a voice model: Light (190 MB) or Accurate (574 MB).
+- Search and AI sit in the note's top bar, also available while typing.
+- Reorganized note menu; Scroll and Book switch by tap or swipe without closing it.
+- Sidebar: the arrow opens the folder and, on mobile, tapping the name shows its actions. Favorites get a star on the row and a filter. Search opens from the magnifier.
+- Settings: separate screens for Storage used and Devices; the update check answers inside its own button.
+- Share as image: switching styles no longer freezes.
+- Book mode with less empty space at the top.
+- Menus, folders and dialogs open and close with continuous motion.
+- Deeper blue in the dark Notebook theme.
+- Fixed: formatting panel cut off on mobile, canvas toolbar running under the second note in split view, and the Android Back button in settings screens.
+
 ## 0.8.4
 - AI: notes with headings are read section by section. The mind map uses the note's headings as branches, with items that explain them; summary, flashcards and quick test cover the whole note, and questions not backed by the text are dropped.
 - Mind map: opens to both sides on desktop, one color per concept from each theme's palette, theme font, and blocks that no longer overlap.
