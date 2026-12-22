@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.8.7
+- Consecutive headings: pressing Enter at the end of a heading that follows another of the same level keeps that level.
+- The toolbar shows the font on screen, including the theme font.
+- Desktop: Settings, the ⋯ menu and the font, heading and spacing lists open on hover. Settings sections expand on hover, one at a time.
+- Deleting a folder and emptying the trash now use hold-to-confirm. Releasing early cancels.
+- Presses show feedback from the touch point. The review summary animates in sequence.
+- Cleaner UI: Pro items and themes show an icon instead of text badges, no arrows on text buttons, no left accent bars in lists, no glowing dot in the logo, no italic headings in the Café theme.
+
 ## 0.8.6
 - Flashcards: decks with cards you typed, pasted or marked with Q:/A: in the note no longer go to the trash on their own. Only empty decks that were never studied are cleaned up.
 - Check for updates: when GitHub rate-limits requests, the button says to try again later.
