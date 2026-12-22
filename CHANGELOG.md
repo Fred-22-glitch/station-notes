@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.8.8
+- PDF highlights in 4 colors. Tap a highlight to recolor it, send it to a note, create a flashcard or remove it. The highlight list jumps to the page.
+- Flashcards: review dates now follow a memory model based on when you are close to forgetting. The button shows the day.
+- Large canvases are lighter: only the block being edited loads an editor.
+- Desktop toolbars moved: formatting sits over the page, the canvas toolbar is vertical on the left.
+- Motion: sliding marker for the open note, list reflow, strike on checked tasks, theme change revealed from the click point.
+- New sounds, one set per theme. Preview in Settings, Appearance.
+- AI: summary, flashcards, mind map and quick test check numbers, limits and negations against the note. Long notes yield more cards and no longer mix subjects.
+- Notes are stored one record each. Existing notes migrate on first launch.
+- Sync: with 3 or more devices, an edit one of them has not seen goes to history.
+- 4-screen intro.
+- Fixed: text reverting when typing with the font list open, deletions undone by the vault, slow search with many notes.
+
 ## 0.8.7
 - Consecutive headings: pressing Enter at the end of a heading that follows another of the same level keeps that level.
 - The toolbar shows the font on screen, including the theme font.
