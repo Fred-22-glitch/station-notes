@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.6
+- Flashcards: decks with cards you typed, pasted or marked with Q:/A: in the note no longer go to the trash on their own. Only empty decks that were never studied are cleaned up.
+- Check for updates: when GitHub rate-limits requests, the button says to try again later.
+- Welcome note updated for the favorites star.
+
 ## 0.8.5
 - Android dictation is transcribed on the device, offline and without Google's speech service. Pauses don't stop it, and text lands in the note while you talk. The first use downloads a voice model: Light (190 MB) or Accurate (574 MB).
 - Search and AI sit in the note's top bar, also available while typing.
