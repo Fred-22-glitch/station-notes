@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.8.9
+- Android dictation: text appears in the note while you speak. The lighter part may still change and settles when the sentence closes.
+- New "Live" voice model (264 MB), downloaded on first use. Accurate is still available in Settings, Language and voice.
+- Dictation uses less CPU and slows down when Android reports the device is warm.
+
 ## 0.8.8
 - PDF highlights in 4 colors. Tap a highlight to recolor it, send it to a note, create a flashcard or remove it. The highlight list jumps to the page.
 - Flashcards: review dates now follow a memory model based on when you are close to forgetting. The button shows the day.
