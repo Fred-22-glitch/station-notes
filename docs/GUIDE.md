@@ -59,7 +59,7 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 
 ## Mistakes notebook
 
-- New → Other types → Mistakes notebook. Each mistake has subject, topic, source, type of mistake, confidence, tags and date, and one or more questions (and sub-questions) with the question, your answer, the right answer and an explanation. These fields are long text with formatting; the formatting bar at the top works in them, images included.
+- New → Mistakes notebook. Each mistake has subject, topic, source, type of mistake, confidence, tags and date, and one or more questions (and sub-questions) with the question, your answer, the right answer and an explanation. These fields are long text with formatting; the formatting bar at the top works in them, images included.
 - Search, and filter by subject, type of mistake and status ("to review today", "review", "mastered").
 - "Reviewed: Remembered / Got it wrong again" schedules the next review at 1, 3, 7 and 14 days; after the last one the mistake is marked as mastered.
 
@@ -77,7 +77,7 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 
 ## Flashcards
 
-- New → Other types → Flashcards from a note, then pick a note. Without the AI, cards come from `Q:`/`A:` lines in the note, or from "Write a card". The deck is listed with your notes and is refreshed when the source note changes.
+- New → Flashcards, then pick a note. Without the AI, cards come from `Q:`/`A:` lines in the note, or from "Write a card". The deck is listed with your notes and is refreshed when the source note changes.
 - Pick how many cards to study and whether they are shuffled. Tap the card to flip it, then mark Got it / Almost / Missed it: swipe right, left or up on touch devices; on a computer, drag the card with the mouse or two fingers on the touchpad, or use the arrow keys. Missed and almost cards are listed at the end of the session. Spaced repetition schedules the rest at 1, 3, 7, 15, 30 and 60 days.
 - "Write a card" adds a question by hand. Use the trash icon on a card to drop it from the deck.
 - Pro: the study AI reads the note and writes the questions on your device, and "Use an external AI" gives you a prompt with the note text and the expected `Q:`/`A:` format to paste into any chatbot (text notes only).
@@ -131,7 +131,7 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 
 ## Notebook PDF and share image
 
-- Export → "Notebook-style PDF" prints the note as a lined notebook page.
+- Export → "Notebook-page PDF" prints the note as a lined notebook page.
 - "Share as image" in the ⋯ menu creates a story-sized (1080×1920) or square image of the note. On Android it opens the system share sheet; on Windows you can save or copy it.
 
 ## Undo
