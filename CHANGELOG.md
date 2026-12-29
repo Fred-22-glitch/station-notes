@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.8.23
+- Contextual bottom toolbar on Android: hides while reading with the keyboard closed; shows Bold, Italic, text color, highlight, tasks, list, undo, redo and A↑ while typing; switches to selection formatting when text is selected (no floating bubble or spellcheck popup covering Cut/Copy).
+- Trimmed A↑ panel (no duplicate buttons from the bottom bar), vertical font-size wheel without blocking sideways scroll, and a dictionary button right on the toolbar (Ignore, Add to dictionary and suggestions) when the cursor or selection is on a misspelled word.
+- Edge-to-edge bottom layout on Android behind the gesture bar.
+- Theme color hierarchy: distinct, high-contrast colors for H1, H2, H3 and bold across all themes; removed automatic yellow highlight on bold in Graph paper.
+- Tasks: drag freely across the entire note (6-dot handle on hover on desktop, visible on the right on Android, with Undo), Sort joins adjacent task lists before sorting, and removed the animated strike line over text.
+- Sidebar: collapsible Favorites section at the top, full-width search bar next to Calendar and Sort, folder menu fixed above the footer, and Mistakes notebook removed for a future redesign (existing notes convert to plain text notes without data loss).
+- Vault: `.json`, `.md`, `.txt` and `.html` files dropped in the vault root or folders appear in the app on Windows and Android.
+- Stylus / S-Pen: side button acts as eraser on canvas and sketch; pen color follows the theme and palm rejection is stricter on Android.
+- External AI supports all 7 tools (Summary, Key topics, Quotes, Mind map, Flashcards, Quick quiz and Study schedule).
+- LAN sync: most recent modification wins, with guard against accidental keystrokes during sync.
+- Direct update checks via `latest.yml` (no GitHub API hourly rate limit) and fixed the update button spinning 360°.
+- Removed built-in dictation (Whisper), General review and redundant note panel; fixed Android tap flicker/ghosting, Favorites star and Titanium/Cyberpunk contrast; updated privacy policy and license (LGPD).
+
 ## 0.8.9
 - Android dictation: text appears in the note while you speak. The lighter part may still change and settles when the sentence closes.
 - New "Live" voice model (264 MB), downloaded on first use. Accurate is still available in Settings, Language and voice.
