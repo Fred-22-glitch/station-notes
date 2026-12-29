@@ -3,20 +3,20 @@ Copyright (c) 2026 OmniStation. All rights reserved.
 
 Station Notes (the program, app, code, name and icon) is proprietary software.
 
-1. Station Notes is paid software. You may download and try it free of charge for 5 days, with everything unlocked except the Soft cyberpunk and Melted ice cream themes (preview only). After the trial, editing and creating notes requires an activation key (one-time payment); without it, your notes stay on the device, readable and exportable. With a key, you may use the app on up to 4 of your own devices, for personal or professional use.
+1. Free and Pro plans: Station Notes is free forever (text editor, canvas, local vault, standard export and local-network sync), for personal or professional use. Station Notes Pro is a one-time payment (no subscription) that unlocks extra features: on-device study AI, exclusive themes and advanced exports. A Pro key is personal: it works on your own devices and may not be shared or resold. If refunded (7-day right of withdrawal under art. 49 of the Brazilian Consumer Protection Code), the key is cancelled and the app returns to the Free plan without losing any notes.
 
-2. You may not copy, modify, decompile or reverse engineer the app (except where permitted by law), redistribute modified versions, sell, rent or sublicense the app or its code, or use the Station Notes name and icon in other products.
+2. Restrictions: you may not copy, modify, decompile or reverse engineer the app (except where permitted by law), redistribute modified versions, sell, rent or sublicense the app or its code, or use the Station Notes name and icon in other products.
 
-3. Official versions are distributed only through the author's channels. Additional features (Station Notes Pro) are offered for a one-time payment; the activation key is personal and may not be resold or shared publicly.
+3. Distribution and ownership: official versions are distributed only through OmniStation channels (GitHub Releases and future official channels). Your notes remain exclusively yours.
 
-4. Privacy: your notes stay on your device and, if you choose, in the vault folder. Nothing is sent to the author or to third parties. Network access is used only for the update check against the project's GitHub Releases and, if you ask for it, to download the study AI model from Hugging Face (the AI runs on the device; note text is never sent). Read aloud uses the device's own voice. The Pro key, if activated, is stored on the device and in the vault and is checked offline.
+4. Privacy (LGPD — Law 13,709/2018): no account, login, ads, tracking or telemetry. Your notes stay on your device and, if you choose, in the vault folder. Network access is strictly limited to: (a) api.github.com / GitHub Releases for updates; (b) huggingface.co only if you choose to download a study AI model (inference runs locally; note text is never sent); (c) loxkbkphvovkzhkcyfjz.supabase.co, at most once a day with Pro active, to download the public SHA-256 hash list of refunded keys and compare locally without sending the key or email. See docs/PRIVACY.md for full LGPD details.
 
-5. Automatic backups are stored in Documents\Station Notes\backups. Uninstalling the app does not delete the vault or the backups.
+5. Automatic backups are stored locally in Documents\Station Notes\backups (PC) and Android/data/app.notesdim/files/backups (Android). Uninstalling the app does not delete the vault or the backups.
 
-6. Station Notes is provided "as is", without warranty of any kind. To the extent permitted by law, the author is not liable for data loss or other damages. Keep regular backups.
+6. Warranty and liability: Station Notes is provided "as is", to the fullest extent permitted by law. The author is not liable for data loss or indirect damages. Keep regular backups.
 
-7. The app uses open source libraries (React, React Flow, TipTap/ProseMirror, Tauri, Capacitor, Fontsource and others), each under its own license. The full list is in the app under Settings > Licenças de código aberto.
+7. Third-party components and AI models: the app uses open-source libraries (React, React Flow, TipTap/ProseMirror, Tauri, llama.cpp, Capacitor, PDF.js, Hunspell, Fontsource fonts and others), each under its own license. Optional AI models Qwen3 (Alibaba Cloud) and Gemma 4 (Google) are licensed under Apache 2.0. The full list is inside the app under Settings > Third-party licenses.
 
-8. This license is governed by the laws of Brazil.
+8. Governing law: this license is governed by the laws of Brazil.
 
 This is a translation of the Portuguese license shipped with the app. If the two differ, the Portuguese version prevails.
