@@ -58,7 +58,7 @@ No account, no ads, no tracking. By [OmniStation](https://omnistation.netlify.ap
 - Tags, collapsible Favorites section, word goals, read mode and full-text search
 
 **Data & Sync**
-- Local vault folder: notes saved as `.json` in folders/subfolders; also reads `.md`, `.txt` and `.html` files placed in the vault
+- Local vault folder: notes saved as `.json` in folders/subfolders; also opens `.md`, `.txt`, `.html`, `.json` and PDF files placed in the vault, without modifying them
 - Encrypted local-network sync (up to 4 devices, 6-digit pairing code, AES-256-GCM, no server)
 - Automatic daily backups, per-note version history with diff view, 30-day trash
 - Export to PDF, notebook-lined PDF, Word (`.doc`), Markdown, HTML, PNG, shareable note images and Obsidian `.canvas`
