@@ -109,4 +109,4 @@ No account, no ads, no analytics. Notes stay on your device and in your vault fo
 
 Issues and bug reports (English or Portuguese): [Issues](https://github.com/Fred-22-glitch/station-notes/issues/new/choose).
 
-<p><img src="docs/imagens/omnistation.svg" width="28" alt="" align="absmiddle"/>&nbsp; © 2026 <a href="https://omnistation.netlify.app">OmniStation</a></p>
+<p><img src="docs/imagens/omnistation.svg" width="28" alt="" align="absmiddle"/>&nbsp; © 2027 <a href="https://omnistation.netlify.app">OmniStation</a></p>
