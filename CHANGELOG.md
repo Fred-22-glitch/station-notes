@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.24
+- PDF export: the first block of a text note lost its formatting, or disappeared when it was an image.
+- Vault: opens .json files from other programs and PDFs, in addition to .md, .txt and .html. Originals are never modified; edits are saved to a separate file. Permanently deleted notes no longer come back.
+- Vault: the folder prompt no longer shows up while typing.
+- Windows: minimum window size lowered from 900 to 420 px, and the layout adapts when the screen is split. The note list becomes a drawer below 1100 px.
+- No scrollbars in the note list and the notes.
+- The Vault button is no longer cut off.
+- Vault: notes whose title starts with _ are read again.
+- LAN sync: uses less local storage, and leaving the group clears it.
+- Windows: menus and dialogs animate on close again.
+
 ## 0.8.23
 - Contextual bottom toolbar on Android: hides while reading with the keyboard closed; shows Bold, Italic, text color, highlight, tasks, list, undo, redo and A↑ while typing; switches to selection formatting when text is selected (no floating bubble or spellcheck popup covering Cut/Copy).
 - Trimmed A↑ panel (no duplicate buttons from the bottom bar), vertical font-size wheel without blocking sideways scroll, and a dictionary button right on the toolbar (Ignore, Add to dictionary and suggestions) when the cursor or selection is on a misspelled word.
