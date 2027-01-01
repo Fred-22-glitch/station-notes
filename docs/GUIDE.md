@@ -57,17 +57,6 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 - Creating a table while the cursor is in a table puts the new one right after it.
 - Renaming the top heading of a text note renames the note, and renaming the note at the top renames the heading.
 
-## Mistakes notebook
-
-- New → Mistakes notebook. Each mistake has subject, topic, source, type of mistake, confidence, tags and date, and one or more questions (and sub-questions) with the question, your answer, the right answer and an explanation. These fields are long text with formatting; the formatting bar at the top works in them, images included.
-- Search, and filter by subject, type of mistake and status ("to review today", "review", "mastered").
-- "Reviewed: Remembered / Got it wrong again" schedules the next review at 1, 3, 7 and 14 days; after the last one the mistake is marked as mastered.
-
-## General review
-
-- Target button next to the calendar. Pick folders, mistake-notebook subjects, tags and a date range (nothing picked means everything) and build the session.
-- Mistakes come first (those due for review first): the answer shows only when you ask, and Remembered / Missed schedules the next review. Then the notes: open each one or skip to the next.
-
 ## Folders and subfolders
 
 - + on a folder: text note, canvas or subfolder. ⋯ on a folder: rename, color, move or delete.
@@ -86,7 +75,7 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 
 - In a note, open the ⋯ menu and tap "Study AI": smart summary and main topics (appended to the note), quote wall (a "Quote wall" note), flashcards, study plan between a start date and an exam date (a task list that shows up on the calendar) and automatic mind map. Flashcard generation keeps running if you switch notes.
 - The model is downloaded once and runs offline: Qwen3 4B (2.5 GB) or Qwen3 1.7B (1.1 GB) on Windows; on Android phones with 6 GB of RAM or more, Gemma 4 E2B on the GPU (2.6 GB, recommended) or Qwen3 4B on the CPU (with less RAM, use the external-AI prompt). It is loaded when a task starts and unloaded when it ends.
-- Speed depends on the device; on Android, "Test the speed on this note" measures it. On a phone each chunk has a 6-minute limit; if it is exceeded, the task stops and keeps what was already done. Cancel stops it right away.
+- Speed depends on the device. On a phone each chunk has a 6-minute limit; if it is exceeded, the task stops and keeps what was already done. Cancel stops it right away.
 - For long texts, "Very long text? Use an external AI" gives you a prompt for the summary, quotes or study plan; paste the reply back and the app brings it in.
 
 ## Notes list and search
@@ -103,7 +92,7 @@ The same guide as in the app (⚙ → How it works). Labels below are from the E
 
 ## Themes and size
 
-- ⚙ → Theme: Notebook (follows dark mode), Graph paper, Coffee, Marble and gold, Heirloom notebook, Watercolor, Polaroid. Soft cyberpunk and Melted ice cream are Pro and animated (turn it off under Settings → Appearance). Each theme restyles the whole app.
+- ⚙ → Theme: Notebook (follows dark mode), Graph paper, Coffee, Titanium and emerald, Heirloom notebook, Watercolor, Polaroid. Soft cyberpunk and Melted ice cream are Pro and animated (turn it off under Settings → Appearance). Each theme restyles the whole app.
 - ⚙ → Note text: font and size, on one row.
 
 ## Read aloud
